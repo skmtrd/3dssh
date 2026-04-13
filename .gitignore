@@ -1,0 +1,14 @@
+# ビルド成果物
+build/
+*.elf
+*.smdh
+*.3dsx
+
+# 自動生成フォントデータ
+source/font_data.c
+
+# フォントプレビュー画像
+tools/*.png
+
+# devkitPro ライブラリ (ローカルビルド)
+lib/
